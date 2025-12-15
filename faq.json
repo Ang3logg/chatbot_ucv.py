@@ -1,0 +1,108 @@
+[
+  {
+    "pregunta": "¿cómo me matriculo?",
+    "respuesta": "Puedes matricularte ingresando a tu intranet en https://intranet.ucv.edu.pe o acudiendo al Centro de Atención Personalizada."
+  },
+  {
+    "pregunta": "¿qué carreras hay?",
+    "respuesta": "Ofrecemos carreras como Ingeniería de Sistemas, Derecho, Psicología, Medicina, Contabilidad, entre otras. Puedes ver la lista completa en https://www.ucv.edu.pe"
+  },
+  {
+    "pregunta": "¿la ucv tiene medicina?",
+    "respuesta": "Sí, contamos con la carrera de Medicina en la sede Los Olivos."
+  },
+  {
+    "pregunta": "¿cuánto cuesta la matrícula?",
+    "respuesta": "El costo de la matrícula puede variar por carrera. Te recomendamos comunicarte con la oficina de finanzas o al WhatsApp 51 12024342 para información exacta."
+  },
+  {
+    "pregunta": "¿cuándo inician las clases?",
+    "respuesta": "Las clases suelen iniciar en marzo (ciclo I) y agosto (ciclo II). Te recomendamos confirmar las fechas con tu escuela."
+  },
+  {
+    "pregunta": "¿cuál es el horario de atención?",
+    "respuesta": "La sede Los Olivos atiende de lunes a viernes de 9:00 a.m. a 8:00 p.m. y sábados de 9:00 a.m. a 2:00 p.m."
+  },
+  {
+    "pregunta": "¿la ucv tiene clases presenciales?",
+    "respuesta": "Sí, la UCV cuenta con modalidades presenciales, semipresenciales y virtuales, dependiendo de la carrera y ciclo."
+  },
+  {
+    "pregunta": "¿cómo ingreso a mi intranet?",
+    "respuesta": "Puedes ingresar a tu intranet en https://intranet.ucv.edu.pe usando tu código de estudiante y contraseña."
+  },
+  {
+    "pregunta": "¿dónde queda la sede los olivos?",
+    "respuesta": "Estamos ubicados en Av. Alfredo Mendiola 6232 - Los Olivos. 📍 Mapa: https://www.google.com/maps?q=-11.955144,-77.068580"
+  },
+  {
+    "pregunta": "¿cómo pago mis pensiones?",
+    "respuesta": "Puedes pagar desde la banca por internet de tu banco, en agentes, o por la plataforma UCV. También puedes consultar con la oficina de finanzas por Zoom."
+  },
+  {
+    "pregunta": "¿qué es la sube?",
+    "respuesta": "La SUBE es una modalidad semipresencial diseñada para estudiantes que trabajan. Consulta con admisión para ver si aplica a tu carrera."
+  },
+  {
+    "pregunta": "¿la ucv tiene idiomas?",
+    "respuesta": "Sí, el Centro de Idiomas ofrece cursos de inglés, portugués, francés y más. Puedes comunicarte por Zoom: https://zoom.us/j/91922235618?pwd=Q09sVC9SSmIvSDJmcGMrcWt3bXQ5UT09"
+  },
+  {
+    "pregunta": "¿cómo contacto con servicios sociales?",
+    "respuesta": "Puedes comunicarte por Zoom con servicios sociales aquí: https://zoom.us/j/96287880969?pwd=Aw5NSFJUd1ExeFRFM3QwR2Tzu3hNdz09"
+  },
+  {
+    "pregunta": "¿hay arquitectura en los olivos?",
+    "respuesta": "Sí, la carrera de Arquitectura está disponible en la sede Los Olivos."
+  },
+  {
+    "pregunta": "¿la ucv tiene ciberseguridad?",
+    "respuesta": "Sí, contamos con la carrera de Ingeniería en Ciberseguridad en Los Olivos."
+  },
+  {
+    "pregunta": "¿tienen redes sociales?",
+    "respuesta": "Sí, puedes encontrarnos en: Facebook: https://www.facebook.com/UCV.Peru | Instagram: https://www.instagram.com/ucv_peru/ | TikTok: https://www.tiktok.com/@ucv_peru"
+  },
+  {
+    "pregunta": "¿dónde está el zoom de ingeniería de sistemas?",
+    "respuesta": "Aquí tienes el Zoom de Ingeniería de Sistemas: https://zoom.us/j/95981648897?pwd=WmlhR3lDMWZScDhXT1F0RjI5UW52Zz09"
+  },
+  {
+    "pregunta": "¿tienen enfermería?",
+    "respuesta": "Sí, Enfermería es una de las carreras de Ciencias de la Salud en la sede Los Olivos."
+  },
+  {
+    "pregunta": "¿tienen posgrado?",
+    "respuesta": "Sí, la UCV ofrece programas de posgrado y posgrado semipresencial. Visita: https://www.ucv.edu.pe"
+  }
+  ,
+{
+  "pregunta": "¿cuánto debo pagar?",
+  "respuesta": "Puedes ver cuánto debes ingresando a Trilce UCV con tu código y contraseña. Ahí encontrarás el detalle económico de tus pensiones y boletas."
+},
+{
+  "pregunta": "¿dónde puedo pagar?",
+  "respuesta": "Puedes pagar en agentes BCP y BBVA, o en línea desde la plataforma Trilce UCV."
+},
+{
+  "pregunta": "¿qué es trilce ucv?",
+  "respuesta": "Trilce UCV es la plataforma donde puedes consultar tus cursos, notas, asistencias, detalle económico, horarios, profesores y más. Ingresa en https://intranet.ucv.edu.pe"
+},
+{
+  "pregunta": "¿cómo hago el trámite de mi carné universitario?",
+  "respuesta": "Debes solicitar tu carné universitario desde la plataforma Trilce UCV o acudiendo al Centro de Atención Personalizada en tu campus."
+},
+{
+  "pregunta": "¿puedo ver mis asistencias?",
+  "respuesta": "Sí, en Trilce UCV puedes ver tus asistencias por curso y profesor, en la sección de información académica."
+},
+{
+  "pregunta": "¿cómo veo mis cursos?",
+  "respuesta": "Ingresa a Trilce UCV o Blackboard UCV para ver tus cursos actuales. En Trilce ves matrícula general; en Blackboard ves contenido académico."
+},
+{
+  "pregunta": "¿qué es blackboard ucv?",
+  "respuesta": "Blackboard UCV es una plataforma donde puedes acceder al contenido académico de tus cursos, como archivos, tareas, exámenes y sesiones virtuales."
+}
+
+]

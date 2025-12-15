@@ -1,0 +1,18 @@
+// Librerias a instalar:
+pip install flet
+pip install openai 
+pip install requests
+pip install python-dotenv
+
+
+limitacion al chat
+q aprenda las preguntas y respuestas de un chat
+
+Chat-Bot/
+├── venv/                      # Entorno virtual
+├── .env                       # API de OpenAI
+├── app2.py                    # Código principal del chatbot
+├── data_ucv.py                # Información real de la sede Los Olivos (Zoom, teléfonos, etc.)
+├── assets/
+│   └── mapa_ucv.png           # Imagen del plano del campus
+└── requirements.txt           # Lista de dependencias

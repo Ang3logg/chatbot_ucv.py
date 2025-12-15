@@ -1,0 +1,16 @@
+pip install flet
+pip install openai
+pip install python-dotenv
+pip install textblob
+
+
+Luego, para que textblob funcione correctamente:
+
+bash
+Copiar
+Editar
+python -m textblob.download_corpora
+
+
+COMANDO PARA EJECUCION:
+python app2.py
